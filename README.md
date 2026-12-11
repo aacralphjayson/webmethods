@@ -2,7 +2,7 @@
 
 ## Quick Create: case, draft and submission
 
-- [x] [SubmitQCDraft](1/BEASTiLIMS/PLCWEBCOMMON/PLCWebMethods.asmx.cs#L237)
+- [] [SubmitQCDraft](1/BEASTiLIMS/PLCWEBCOMMON/PLCWebMethods.asmx.cs#L237)
   - Pages: [QuickCreate_Advanced.aspx](1/BEASTiLIMS/QuickCreate_Advanced.aspx)
   - Inputs: `formname`, `content`, `dept_code`, `dept_case_num`, `is_new_case`, `qc_attachment_keys`, `xml_key`
   - Call site: [QCAdvanced.js:2302](1/BEASTiLIMS/JavaScripts/QCAdvanced.js#L2302)
